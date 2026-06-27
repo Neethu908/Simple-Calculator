@@ -39,11 +39,11 @@ Simple-Calculator/
 
 ## 📸 Screenshot
 
-You can add a screenshot of your calculator here after uploading it.
+    <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eaca0749-d45b-4320-b0a3-e3f2c2ad67a4" />
+
 
 ## 👩‍💻 Author
-
-**Neethu J**
+Neethu J
 
 - GitHub: https://github.com/Neethu908
 
